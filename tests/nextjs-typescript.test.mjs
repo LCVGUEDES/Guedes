@@ -12,6 +12,7 @@ test("usa os comandos oficiais do Next.js", async () => {
   assert.equal(packageJson.scripts.dev, "next dev");
   assert.equal(packageJson.scripts.build, "next build");
   assert.equal(packageJson.scripts.start, "next start");
+  assert.equal(packageJson.engines.node, "22.x");
   assert.equal(packageJson.dependencies.next, "16.2.6");
   assert.equal(packageJson.devDependencies.typescript, "5.9.3");
   assert.equal(packageJson.dependencies.vinext, undefined);
